@@ -136,9 +136,9 @@ Example:
 
 | Field | Submitted value |
 |---|---|
-| Data ID | 1003 |
-| Name | Rahul |
-| Email | rahul@example.com |
+| Data ID | 1004 |
+| Name | Kalam |
+| Email | kalam@example.com |
 | City | Chennai |
 
 If Data ID `1003` does not exist, the record is stored successfully.
